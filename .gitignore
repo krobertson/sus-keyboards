@@ -1,1 +1,4 @@
 production
+*-backups/
+.history/
+*.lck

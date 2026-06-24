@@ -762,7 +762,7 @@
         "uuid": "4a1b4921-3d50-431e-95f1-0341e251714e"
       }
     ],
-    "used_designators": "CH1-70,C1-2,S1-4,LED1-53,D1-68",
+    "used_designators": "CH1-70,S1-4,C1-2,LED1-53,D1-68",
     "variants": []
   },
   "sheets": [
