@@ -3584,6 +3584,12 @@
 		(uuid "09fba68e-503f-4dc7-8887-739d10c8edba")
 	)
 	(junction
+		(at 464.82 351.79)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0ac5878c-716c-4f25-bf6e-5ad15eb28150")
+	)
+	(junction
 		(at 518.16 330.2)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3770,6 +3776,12 @@
 		(uuid "2175af05-4168-45eb-a8f1-bbaf3545edc9")
 	)
 	(junction
+		(at 472.44 347.98)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "22444e37-b563-4ae7-be80-08eac4d7c0a4")
+	)
+	(junction
 		(at 473.71 173.99)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3912,6 +3924,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "39c96d65-6bbd-45c9-b879-ab9a016f415e")
+	)
+	(junction
+		(at 351.79 168.91)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3a4d4878-555e-4fdd-9a74-4dce0454fc5c")
 	)
 	(junction
 		(at 678.18 443.23)
@@ -4688,6 +4706,12 @@
 		(uuid "aaf9ff77-1a7f-4999-a1e2-671d7089f873")
 	)
 	(junction
+		(at 472.44 332.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "abb54e91-203b-4625-b37b-89148d3070c1")
+	)
+	(junction
 		(at 472.44 289.56)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4968,6 +4992,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d1112ce6-f0b1-480e-af11-06ec26e382f4")
+	)
+	(junction
+		(at 463.55 453.39)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d1279599-b050-4746-9311-91759a944fd0")
 	)
 	(junction
 		(at 575.31 156.21)
@@ -5316,6 +5346,10 @@
 		(uuid "6344f006-869f-4cb2-a4e5-ee1c994eb8f5")
 	)
 	(no_connect
+		(at 461.01 340.36)
+		(uuid "862ae134-2217-4431-8fd8-4f6177c9d680")
+	)
+	(no_connect
 		(at 119.38 354.33)
 		(uuid "8a243cee-5ac1-4602-92ec-b54a51a0809a")
 	)
@@ -5368,6 +5402,16 @@
 			(type default)
 		)
 		(uuid "0263edda-97e3-48f1-aa3e-c0ef27aef420")
+	)
+	(wire
+		(pts
+			(xy 344.17 168.91) (xy 351.79 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "02f45419-8fa7-4cbe-8413-d84ce638a41d")
 	)
 	(wire
 		(pts
@@ -5638,6 +5682,16 @@
 			(type default)
 		)
 		(uuid "0d516505-261e-45d3-8c40-583187432d34")
+	)
+	(wire
+		(pts
+			(xy 463.55 453.39) (xy 463.55 455.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0d77d455-f53e-4a78-b0d9-4d062cede1cc")
 	)
 	(wire
 		(pts
@@ -6551,7 +6605,7 @@
 	)
 	(wire
 		(pts
-			(xy 469.9 453.39) (xy 472.44 453.39)
+			(xy 459.74 453.39) (xy 463.55 453.39)
 		)
 		(stroke
 			(width 0)
@@ -6788,6 +6842,16 @@
 			(type default)
 		)
 		(uuid "325acf1f-2b31-4106-ae65-729cac41a780")
+	)
+	(wire
+		(pts
+			(xy 464.82 351.79) (xy 464.82 340.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "32b1fe10-42f9-4c10-98e8-f0bc22a6ca73")
 	)
 	(wire
 		(pts
@@ -7498,6 +7562,16 @@
 			(type default)
 		)
 		(uuid "49fd01c9-a576-4164-b8f2-2d7be82bdeca")
+	)
+	(wire
+		(pts
+			(xy 463.55 461.01) (xy 463.55 463.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4a86ecd8-3517-408c-ab6b-a225900013fa")
 	)
 	(wire
 		(pts
@@ -9411,6 +9485,16 @@
 	)
 	(wire
 		(pts
+			(xy 453.39 347.98) (xy 472.44 347.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8a67a9d4-1535-4622-ade1-6bd0d65fb116")
+	)
+	(wire
+		(pts
 			(xy 448.31 199.39) (xy 448.31 213.36)
 		)
 		(stroke
@@ -9791,7 +9875,7 @@
 	)
 	(wire
 		(pts
-			(xy 464.82 360.68) (xy 464.82 340.36)
+			(xy 464.82 360.68) (xy 464.82 351.79)
 		)
 		(stroke
 			(width 0)
@@ -10271,6 +10355,16 @@
 	)
 	(wire
 		(pts
+			(xy 463.55 453.39) (xy 472.44 453.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a796324e-98cb-43d6-ba16-445990d5f0eb")
+	)
+	(wire
+		(pts
 			(xy 723.9 330.2) (xy 723.9 332.74)
 		)
 		(stroke
@@ -10618,6 +10712,16 @@
 			(type default)
 		)
 		(uuid "b377d34c-75fa-4e78-9323-28ce66d0c93b")
+	)
+	(wire
+		(pts
+			(xy 445.77 351.79) (xy 464.82 351.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b3c5ba85-50b4-4e2b-9d16-b9ff834bd157")
 	)
 	(wire
 		(pts
@@ -10971,6 +11075,16 @@
 	)
 	(wire
 		(pts
+			(xy 463.55 463.55) (xy 472.44 463.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c0219a66-19ea-4559-9059-8ca6f0e5745e")
+	)
+	(wire
+		(pts
 			(xy 541.02 440.69) (xy 541.02 443.23)
 		)
 		(stroke
@@ -11301,6 +11415,16 @@
 	)
 	(wire
 		(pts
+			(xy 445.77 340.36) (xy 445.77 351.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cb9d9439-a3ee-4344-8aa4-f3275d56c396")
+	)
+	(wire
+		(pts
 			(xy 655.32 350.52) (xy 678.18 350.52)
 		)
 		(stroke
@@ -11468,6 +11592,16 @@
 			(type default)
 		)
 		(uuid "d1c6ca93-fec3-4b7f-9790-804c12b906ae")
+	)
+	(wire
+		(pts
+			(xy 453.39 332.74) (xy 472.44 332.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d2600d60-5fd1-4c4c-b86f-62430ef821e3")
 	)
 	(wire
 		(pts
@@ -12548,6 +12682,16 @@
 			(type default)
 		)
 		(uuid "fa21ddaf-23c1-4397-b404-abbd40bd7d9b")
+	)
+	(wire
+		(pts
+			(xy 339.09 163.83) (xy 346.71 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fa3d39d2-76c7-40eb-8e39-a95edb8d5cf0")
 	)
 	(wire
 		(pts
@@ -15750,7 +15894,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C60490"
+		(property "LCSC" "C25744"
 			(at 392.43 457.2 0)
 			(hide yes)
 			(show_name no)
@@ -19513,6 +19657,103 @@
 	)
 	(symbol
 		(lib_id "PCM_marbastlib-gateron_lp:KS33_SK6812MINI-E")
+		(at 453.39 340.36 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "23c9feba-c9bf-43f7-8d62-c2dfb6f37c63")
+		(property "Reference" "LED69"
+			(at 463.55 333.9398 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SK6812"
+			(at 463.55 336.4798 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "PCM_marbastlib-mx:LED_MX_6028R"
+			(at 453.39 340.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 453.39 340.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
+			(at 453.39 340.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5149201"
+			(at 453.39 340.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "e6b6b320-1be7-4295-8606-a75b06af9078")
+		)
+		(pin "1"
+			(uuid "614ba987-9b52-43b9-a6fa-99ed8eb673b9")
+		)
+		(pin "2"
+			(uuid "7f6c7cde-ccd0-475b-b2a1-5492e9b6f63c")
+		)
+		(pin "4"
+			(uuid "f7305721-957c-4b2f-9668-5e47fddfcd13")
+		)
+		(instances
+			(project "sus65"
+				(path "/4a1b4921-3d50-431e-95f1-0341e251714e"
+					(reference "LED69")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_marbastlib-gateron_lp:KS33_SK6812MINI-E")
 		(at 632.46 299.72 0)
 		(unit 1)
 		(body_style 1)
@@ -21482,7 +21723,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 469.9 453.39 90)
+		(at 459.74 453.39 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -21493,7 +21734,7 @@
 		(fields_autoplaced yes)
 		(uuid "33f95540-ca3a-46a1-a5c4-3037a3d10c7c")
 		(property "Reference" "#PWR024"
-			(at 473.71 453.39 0)
+			(at 463.55 453.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21504,7 +21745,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 466.09 453.3899 90)
+			(at 455.93 453.3899 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21515,7 +21756,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 469.9 453.39 0)
+			(at 459.74 453.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21526,7 +21767,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 469.9 453.39 0)
+			(at 459.74 453.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21537,7 +21778,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 469.9 453.39 0)
+			(at 459.74 453.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25937,7 +26178,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C60490"
+		(property "LCSC" "C25744"
 			(at 238.76 337.82 0)
 			(hide yes)
 			(show_name no)
@@ -29942,7 +30183,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-mx:LED_MX_6028R-ROT"
+		(property "Footprint" "PCM_marbastlib-mx:LED_MX_6028R"
 			(at 472.44 340.36 0)
 			(hide yes)
 			(show_name no)
@@ -34135,6 +34376,97 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
+		(at 463.55 458.47 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9ee055e5-3a7e-475b-83a7-b5c19f386aaf")
+		(property "Reference" "CL69"
+			(at 464.82 455.9299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 464.82 461.0099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 463.55 458.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 463.55 458.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 463.55 458.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C307331"
+			(at 463.55 458.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9e20020c-8cbf-4ab9-a590-0387b8ebe0bc")
+		)
+		(pin "2"
+			(uuid "95fc4b3e-f906-4be9-b25b-db95858b4212")
+		)
+		(instances
+			(project "sus65"
+				(path "/4a1b4921-3d50-431e-95f1-0341e251714e"
+					(reference "CL69")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
 		(at 701.04 448.31 180)
 		(unit 1)
 		(body_style 1)
@@ -35222,6 +35554,86 @@
 			(project "sus65"
 				(path "/4a1b4921-3d50-431e-95f1-0341e251714e"
 					(reference "D35")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_marbastlib-gateron_lp:KS33_SW_HS_KS-2P02B01-02")
+		(at 341.63 166.37 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a8030543-0de2-475f-9921-dc4417ab9bc6")
+		(property "Reference" "CH69"
+			(at 341.63 158.75 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Caps"
+			(at 341.63 161.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_1u"
+			(at 341.63 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 341.63 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, normally open, two pins, 45° tilted"
+			(at 341.63 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bad3b829-b3bb-4021-a163-74755f1e2e14")
+		)
+		(pin "2"
+			(uuid "b50778d1-4d3b-47ae-bd42-742c368edd35")
+		)
+		(instances
+			(project "sus65"
+				(path "/4a1b4921-3d50-431e-95f1-0341e251714e"
+					(reference "CH69")
 					(unit 1)
 				)
 			)
